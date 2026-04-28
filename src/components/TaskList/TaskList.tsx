@@ -11,6 +11,14 @@ function TaskList() {
       status: "pending",
       priority: "medium",
     },
+    {
+      id: "2",
+      title: "Second Task",
+      description: "Another example task",
+      createdAt: new Date(),
+      status: "in-progress",
+      priority: "high",
+    },
   ];
 
   return (
