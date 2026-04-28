@@ -13,7 +13,17 @@ function TaskList() {
     },
   ];
 
-  return <div>Task List</div>;
+  return (
+    <div>
+      <h2>Task List</h2>
+
+      {tasks.map((task) => (
+        <div key={task.id}>
+          <p>{task.title}</p>
+        </div>
+      ))}
+    </div>
+  );
 }
 
 export default TaskList;
