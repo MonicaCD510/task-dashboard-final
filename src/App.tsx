@@ -4,7 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import TaskList from "./components/TaskList/TaskList";
-
+import TaskForm from "./components/TaskForm/TaskForm";
 function App() {
   const [count, setCount] = useState(0)
 
@@ -21,7 +21,7 @@ function App() {
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
           </p>
-
+        <TaskForm />
           <TaskList />
         </div>
         <button
