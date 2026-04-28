@@ -20,6 +20,8 @@ function TaskList() {
       {tasks.map((task) => (
         <div key={task.id}>
           <p>{task.title}</p>
+          <p>{task.description}</p>
+          <p>Status: {task.status}</p>
         </div>
       ))}
     </div>
