@@ -1,5 +1,13 @@
 function TaskForm() {
-  return <div>Task Form</div>;
+  return (
+    <form>
+      <h2>Add Task</h2>
+
+      <input type="text" placeholder="Task title" />
+
+      <button type="submit">Add Task</button>
+    </form>
+  );
 }
 
 export default TaskForm;
