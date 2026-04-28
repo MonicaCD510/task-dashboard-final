@@ -1,3 +1,18 @@
+Reflection
+
+For this project, I built a Task Management Dashboard using React and TypeScript. I created components like TaskForm and TaskList and connected them through the App component using props and state. I used useState to manage tasks and passed functions like addTask down to child components.
+
+TypeScript helped me define a Task interface and properly type my props. At first, I had errors when passing data between components, but fixing the types helped everything work correctly.
+
+The main challenge was understanding everything while building and connecting the components. I had to learn where state should live and how components communicate. Once I moved the task data to the App component and passed it down, it started to make sense.
+
+Overall, this project helped me better understand React state, component structure, and how to connect everything together.
+
+
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
